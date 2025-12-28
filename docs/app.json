@@ -1,0 +1,1 @@
+[{"name": "app.py", "content": "from shiny.express import input, render, ui\n\n\nwith ui.sidebar():\n    ui.input_slider(\"n\", \"N\", 0, 100, 20)\n    ui.input_text(\"name\", \"Enter your name\", \"your name ?\")\n\n\n@render.text\ndef txt():\n    return f\"n*2 is {input.n() * 2}\"\n\n@render.text\ndef name_out():\n    return input.name()\n\n", "type": "text"}]
